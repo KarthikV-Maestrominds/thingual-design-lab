@@ -1,0 +1,42 @@
+﻿name: thingual_design_lab
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  thingual_ui:
+    path: packages/thingual_ui
+  flutter_riverpod: ^2.4.0
+  smooth_page_indicator: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/Outfit/static/Outfit-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Outfit/static/Outfit-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Outfit/static/Outfit-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Outfit/static/Outfit-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Outfit/static/Outfit-Bold.ttf
+          weight: 700
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrains_Mono/static/JetBrainsMono-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/JetBrains_Mono/static/JetBrainsMono-Bold.ttf
+          weight: 700
